@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DJ WhySham — Your Consulting Community DJ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#home" id="navbar__logo">WHYSHAM617</a>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#about"      class="navbar__links">About</a></li>
+        <li><a href="#services"   class="navbar__links">Services</a></li>
+        <li><a href="#highlights" class="navbar__links">Events</a></li>
+        <li><a href="#programs"   class="navbar__links">Programs</a></li>
+        <li><a href="#contact"    class="navbar__links navbar__links--cta">Book Now</a></li>
+      </ul>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          <svg class="icon-sun"  width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        </button>
+        <button class="navbar__toggle" id="navToggle" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__content">
+      <p class="hero__greeting">FROM THE 617 TO YOUR BACKYARD</p>
+      <h1 class="hero__name">DJ WhySham</h1>
+      <p class="hero__title">Your Consulting Community DJ</p>
+      <p class="hero__subtitle">
+        Boston's most versatile DJ — bridging music, sports, and community.
+        5x Boston Music Award nominee. Official MatchDay DJ for Boston Legacy FC.
+        Recording Academy voting member.
+      </p>
+      <div class="hero__actions">
+        <a href="#contact"    class="btn btn--primary">Book Now</a>
+        <a href="#about"      class="btn btn--outline">Learn More</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint"><span></span></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section__title">About WhySham</h2>
+      <p class="section__subtitle">Dorchester native. Activist. Entrepreneur. Community DJ.</p>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            DJ WhySham is Boston's premier consulting community DJ — a Dorchester native who has
+            shaped the city's music and entertainment landscape for over a decade. A 5x Boston Music
+            Award nominee, Recording Academy voting member, and founder of Boston Got Next
+            Entertainment, she brings a unique blend of artistry, activism, and business acumen to
+            every stage and every conversation.
+          </p>
+          <p>
+            From headlining the NAACP 141st National Convention to DJing the 2024 NBA Boston Celtics
+            Championship celebration, WhySham has proven that a DJ can be more than just music —
+            she's a movement. She's opened for DJ Jazzy Jeff, shared stages with Megan Thee Stallion,
+            and served as the Official MatchDay DJ for Boston Legacy FC.
+          </p>
+          <p>
+            Beyond the decks, she's a consultant who has worked with 100+ local artists and athletes,
+            connecting them to resources, opportunities, and platforms that elevate their careers and
+            amplify their communities.
+          </p>
+          <div class="hero__actions" style="margin-top:1.75rem;justify-content:flex-start;">
+            <a href="https://www.tiktok.com/@whysham617" target="_blank" rel="noopener" class="btn btn--outline">TikTok</a>
+            <a href="https://www.instagram.com/whysham617/" target="_blank" rel="noopener" class="btn btn--outline">Instagram</a>
+          </div>
+        </div>
+        <div class="about__stats">
+          <div class="stat">
+            <span class="stat__number">5x</span>
+            <span class="stat__label">Boston Music Award Nominee</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">100+</span>
+            <span class="stat__label">Artists Consulted</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">617</span>
+            <span class="stat__label">Boston Born &amp; Raised</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">'23</span>
+            <span class="stat__label">Recording Academy Voting Member</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">300+</span>
+            <span class="stat__label">Finally Fest Attendees</span>
+          </div>
+          <div class="stat">
+            <span class="stat__number">10+</span>
+            <span class="stat__label">Years in the Game</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section__title">Services</h2>
+      <p class="section__subtitle">DJ. Consultant. Curator. Community builder. Pick your lane.</p>
+      <div class="services__grid">
+
+        <div class="service-card">
+          <div class="service-card__icon">🎧</div>
+          <h3 class="service-card__name">DJ &amp; Event Services</h3>
+          <p class="service-card__desc">
+            From corporate events to club nights, sports games to festivals — WhySham reads the room
+            and delivers every time. Official MatchDay DJ for Boston Legacy FC.
+          </p>
+          <ul class="service-card__features">
+            <li>Corporate &amp; Private Events</li>
+            <li>Sports Entertainment</li>
+            <li>Festival &amp; Concert DJing</li>
+            <li>Event Playlist Curation</li>
+            <li>Equipment Rental</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">Book a Set</a>
+        </div>
+
+        <div class="service-card service-card--featured">
+          <span class="service-card__badge">Most Popular</span>
+          <div class="service-card__icon">🎤</div>
+          <h3 class="service-card__name">Artist Consulting</h3>
+          <p class="service-card__desc">
+            100+ local artists mentored. WhySham connects artists to performance opportunities,
+            branding experts, grants, and the industry relationships that actually move the needle.
+          </p>
+          <ul class="service-card__features">
+            <li>Brand Strategy &amp; Social Rebranding</li>
+            <li>Performance Opportunity Placement</li>
+            <li>Album Release Strategy</li>
+            <li>Grant &amp; Funding Navigation</li>
+            <li>Studio &amp; Production Connections</li>
+          </ul>
+          <a href="#contact" class="btn btn--primary btn--full">Get Consulting</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">🏆</div>
+          <h3 class="service-card__name">Athlete Consulting</h3>
+          <p class="service-card__desc">
+            Helping athletes build their personal brand off the field. WhySham connects athletes to
+            entertainment, media, and community opportunities in Boston's sports scene.
+          </p>
+          <ul class="service-card__features">
+            <li>Personal Brand Development</li>
+            <li>Event &amp; Appearance Coordination</li>
+            <li>Media &amp; Press Connections</li>
+            <li>Community Engagement Strategy</li>
+            <li>Health &amp; Wellness Referrals</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full">Learn More</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">🎓</div>
+          <h3 class="service-card__name">DJ Education</h3>
+          <p class="service-card__desc">
+            Teaching the next generation. WhySham offers youth DJ lessons and basic music production
+            education in schools and businesses across Boston and beyond.
+          </p>
+          <ul class="service-card__features">
+            <li>Youth DJ Workshops</li>
+            <li>Basic Music Production</li>
+            <li>School &amp; Business Programs</li>
+            <li>Community Center Sessions</li>
+          </ul>
+          <a href="#contact" class="btn btn--outline btn--full">Inquire</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <section class="projects" id="highlights">
+    <div class="container">
+      <h2 class="section__title">Major Highlights</h2>
+      <p class="section__subtitle">From Boston to the national stage — here's what WhySham has been up to.</p>
+      <div class="projects__grid">
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__icon">🏀</span>
+          </div>
+          <h3 class="project-card__title">2024 NBA Celtics Championship Celebration</h3>
+          <p class="project-card__desc">
+            Official DJ for the Boston Celtics Championship celebration — the city's biggest sports
+            moment of 2024.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Sports</span><span class="tag">Boston</span><span class="tag">NBA</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__icon">✊</span>
+          </div>
+          <h3 class="project-card__title">NAACP 141st National Convention</h3>
+          <p class="project-card__desc">
+            Headlined as the official DJ for the NAACP's 141st National Convention in Boston, 2023.
+            Featured in The Boston Globe.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Activism</span><span class="tag">National Stage</span><span class="tag">2023</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__icon">⚽</span>
+          </div>
+          <h3 class="project-card__title">Boston Legacy FC — Official MatchDay DJ</h3>
+          <p class="project-card__desc">
+            The official MatchDay DJ for Boston Legacy FC, bringing high energy to every home game
+            and kit release event throughout the season.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Soccer</span><span class="tag">Ongoing</span><span class="tag">Boston Legacy FC</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__icon">🎵</span>
+          </div>
+          <h3 class="project-card__title">Opened for DJ Jazzy Jeff</h3>
+          <p class="project-card__desc">
+            Opened for legendary DJ Jazzy Jeff — a milestone moment cementing WhySham's status in
+            the national DJ conversation.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Live Performance</span><span class="tag">National Act</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__icon">🎪</span>
+          </div>
+          <h3 class="project-card__title">Fenway Bowl &amp; Boston Calling</h3>
+          <p class="project-card__desc">
+            Performed at Boston's most iconic venues — Fenway Bowl and Boston Calling — alongside
+            major national acts including Megan Thee Stallion.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Festival</span><span class="tag">Fenway</span><span class="tag">Boston</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-card__header">
+            <span class="project-card__icon">🏒</span>
+          </div>
+          <h3 class="project-card__title">PWHL Fleet Boston</h3>
+          <p class="project-card__desc">
+            Part of the PWHL Fleet Boston entertainment experience — supporting women's professional
+            hockey in the city and expanding the sports entertainment footprint.
+          </p>
+          <div class="project-card__tags">
+            <span class="tag">Hockey</span><span class="tag">Women's Sports</span><span class="tag">PWHL</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROGRAMS -->
+  <section class="about" id="programs" style="background: var(--clr-bg);">
+    <div class="container">
+      <h2 class="section__title">Programs &amp; Initiatives</h2>
+      <p class="section__subtitle">Building community through music, activism, and entrepreneurship.</p>
+      <div class="services__grid" style="margin-top:3rem;">
+
+        <div class="service-card">
+          <div class="service-card__icon">🏙️</div>
+          <h3 class="service-card__name">Boston Got Next Entertainment</h3>
+          <p class="service-card__desc">
+            Founded by WhySham, Boston Got Next is a platform dedicated to elevating local artists
+            through private listening sessions, performance feedback, album release strategy, and
+            career development. 100+ artists consulted to date.
+          </p>
+          <a href="https://bostongotnext.com" target="_blank" rel="noopener" class="btn btn--outline btn--full" style="margin-top:auto;">Visit Site</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">📻</div>
+          <h3 class="service-card__name">Lunch Is Ova</h3>
+          <p class="service-card__desc">
+            WhySham's on-air radio show on SparkFM Online — spotlighting Boston's music scene,
+            community voices, and the culture that makes the 617 one of a kind.
+          </p>
+          <a href="#contact" class="btn btn--outline btn--full" style="margin-top:auto;">Tune In</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">🌟</div>
+          <h3 class="service-card__name">Finally Fest</h3>
+          <p class="service-card__desc">
+            A women-led annual music festival celebrating female artists in Boston. The debut
+            "Finally" project — featuring all-women artists — was re-released through Roc Nation /
+            Equity Distribution with 300+ attendees at the live event.
+          </p>
+          <a href="#contact" class="btn btn--outline btn--full" style="margin-top:auto;">Get Involved</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-card__icon">✊</div>
+          <h3 class="service-card__name">The Social Justice T.R.A.P Movement</h3>
+          <p class="service-card__desc">
+            A music and activism initiative addressing trauma and mental health in communities of
+            color through art. Funded by the Boston Public Health Commission and supported by the
+            Mass Cultural Council.
+          </p>
+          <a href="#contact" class="btn btn--outline btn--full" style="margin-top:auto;">Support the Movement</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESS -->
+  <section class="projects" id="press" style="padding:5rem 0;">
+    <div class="container">
+      <h2 class="section__title">As Seen In</h2>
+      <p class="section__subtitle">WhySham's story has been told by Boston's biggest media outlets.</p>
+      <div class="projects__grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr));">
+        <div class="project-card" style="text-align:center;">
+          <p class="project-card__title" style="font-size:1.3rem;">The Boston Globe</p>
+          <p class="project-card__desc">NAACP Convention feature, 2023</p>
+        </div>
+        <div class="project-card" style="text-align:center;">
+          <p class="project-card__title" style="font-size:1.3rem;">WBUR</p>
+          <p class="project-card__desc">ARTery Top 25 Cohort, 2021</p>
+        </div>
+        <div class="project-card" style="text-align:center;">
+          <p class="project-card__title" style="font-size:1.3rem;">Boston Herald</p>
+          <p class="project-card__desc">Music &amp; community coverage</p>
+        </div>
+        <div class="project-card" style="text-align:center;">
+          <p class="project-card__title" style="font-size:1.3rem;">Boston Hassle</p>
+          <p class="project-card__desc">Top 10 Boston Moments of 2018</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section__title">Book WhySham</h2>
+      <p class="section__subtitle">Ready to bring the 617 energy to your event? Let's talk.</p>
+      <form class="contact__form" id="contactForm">
+        <div class="form__row">
+          <div class="form__group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+          </div>
+          <div class="form__group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+        </div>
+        <div class="form__group">
+          <label for="event">Event Type</label>
+          <input type="text" id="event" name="event" placeholder="e.g. Corporate Event, Sports Game, Festival, Workshop..." />
+        </div>
+        <div class="form__group">
+          <label for="message">Tell Me More</label>
+          <textarea id="message" name="message" rows="5" placeholder="Date, location, vibe, audience size, and anything else WhySham should know..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Send Booking Request</button>
+        <p class="form__status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <span class="footer__name">WHYSHAM</span>
+        <div class="footer__social">
+          <a href="https://www.tiktok.com/@whysham617"        target="_blank" rel="noopener" class="footer__social-link">TikTok</a>
+          <a href="https://www.instagram.com/whysham617/"     target="_blank" rel="noopener" class="footer__social-link">Instagram</a>
+          <a href="https://www.youtube.com/djwhysham"         target="_blank" rel="noopener" class="footer__social-link">YouTube</a>
+          <a href="https://djwhysham.bandcamp.com"            target="_blank" rel="noopener" class="footer__social-link">Bandcamp</a>
+        </div>
+        <span class="footer__copy">© 2025 DJ WhySham. From the 617.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
